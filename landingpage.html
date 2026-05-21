@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Landing Page</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* NAVBAR */
+
+header{
+    width:100%;
+    background:#111;
+    color:white;
+    padding:15px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#00bcd4;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:25px;
+    font-size:15px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00bcd4;
+}
+
+/* HERO SECTION */
+
+.hero{
+    width:100%;
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding:0 80px;
+    color:white;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero-text h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:20px;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+.btn{
+    padding:14px 35px;
+    background:#00bcd4;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0097a7;
+}
+
+/* ABOUT SECTION */
+
+.about{
+    padding:100px 80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    background:white;
+}
+
+.about img{
+    width:350px;
+    border-radius:15px;
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-text h2{
+    font-size:40px;
+    margin-bottom:20px;
+    color:#222;
+}
+
+.about-text p{
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+}
+
+/* SERVICES */
+
+.services{
+    padding:80px 60px;
+    background:#f0f0f0;
+    text-align:center;
+}
+
+.services h2{
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.service-box{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#00bcd4;
+}
+
+.card p{
+    color:#666;
+    line-height:1.6;
+}
+
+/* CONTACT */
+
+.contact{
+    padding:80px 60px;
+    background:#111;
+    color:white;
+    text-align:center;
+}
+
+.contact h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.contact p{
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .hero{
+        padding:0 30px;
+        text-align:center;
+    }
+
+    .hero-text h1{
+        font-size:40px;
+    }
+
+    .about{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    header{
+        flex-direction:column;
+        padding:20px;
+    }
+
+    nav{
+        margin-top:10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="logo">TechVision</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>Build Your Future With Creativity</h1>
+
+        <p>
+            We design beautiful websites and modern digital experiences 
+            for startups, students, and businesses. Learn, create, and grow 
+            with innovative web solutions.
+        </p>
+
+        <a href="#" class="btn">Get Started</a>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about">
+
+    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500" alt="Developer">
+
+    <div class="about-text">
+
+        <h2>About Us</h2>
+
+        <p>
+            TechVision is a creative web development platform focused on
+            building responsive and attractive websites. Our goal is to help
+            beginners and businesses create professional online experiences
+            using HTML, CSS, and JavaScript.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services">
+
+    <h2>Our Services</h2>
+
+    <div class="service-box">
+
+        <div class="card">
+            <h3>Web Design</h3>
+
+            <p>
+                Modern and responsive website designs with clean layouts
+                and attractive user interfaces.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Frontend Development</h3>
+
+            <p>
+                Fast and interactive websites created using HTML, CSS,
+                JavaScript, and Bootstrap.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Creative Ideas</h3>
+
+            <p>
+                Unique landing pages and portfolio designs that improve
+                user engagement and creativity.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Email: techvision@gmail.com</p>
+    <p>Phone: +91 9876543210</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>© 2026 TechVision | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
